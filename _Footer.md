@@ -1,0 +1,1 @@
+© 2026 Grand 7 | G7TA | Trustworthy Ai
